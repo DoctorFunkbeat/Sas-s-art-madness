@@ -1,3 +1,10 @@
+# Ref for zip hi ok🥺
+<img width="960" height="640" alt="Untitled564_20261130212210" src="https://github.com/user-attachments/assets/a087d37c-a986-4e92-b0ae-00f90eab0cef" />
+
+
+
+
+
 # pspspsps zip
 
 <img width="3024" height="4032" alt="image" src="https://github.com/user-attachments/assets/ee5461f6-f48b-4ea5-9939-671a49ac785f" />
