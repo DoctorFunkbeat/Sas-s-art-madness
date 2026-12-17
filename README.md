@@ -1,3 +1,12 @@
+# REF FOR dino awawaww
+
+<img width="689" height="559" alt="Untitled80_20261217200450" src="https://github.com/user-attachments/assets/9bc3d38c-f022-4017-bd59-c9a8fe8d3ccc" />
+
+<img width="645" height="1398" alt="IMG_8893" src="https://github.com/user-attachments/assets/54490aeb-5cd9-4cc3-8008-239baae29065" />
+
+
+
+
 # Ref for zip hi ok🥺
 <img width="960" height="640" alt="Untitled564_20261130212210" src="https://github.com/user-attachments/assets/a087d37c-a986-4e92-b0ae-00f90eab0cef" />
 
