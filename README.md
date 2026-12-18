@@ -1,3 +1,11 @@
+# Art trade with Dino! Hope u like it <3 (feel free to save and use it as pfp or smth!)
+
+
+<img width="689" height="559" alt="image" src="https://github.com/user-attachments/assets/ff1930d5-ead0-4f93-8558-d7f5f504dc27" />
+
+
+
+
 # REF FOR dino awawaww
 
 <img width="689" height="559" alt="Untitled80_20261217200450" src="https://github.com/user-attachments/assets/9bc3d38c-f022-4017-bd59-c9a8fe8d3ccc" />
